@@ -1,0 +1,39 @@
+# Build outputs
+/target/
+/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Agent and editor configuration
+.agent/
+.agents/
+.claude/
+.codex/
+.cursor/
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md
+**/.agent/
+**/.agents/
+
+# Local promo video assets (contains system fonts, agent files, and local reports)
+/video/
+**/.hyperframes/
+**/check.json
+node_modules/
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bmp
+*.tmp

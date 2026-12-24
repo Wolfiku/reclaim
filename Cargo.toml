@@ -1,0 +1,15 @@
+[workspace]
+members = ["kit", "app", "setup"]
+resolver = "2"
+
+[workspace.dependencies]
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.31"
+winreg = "0.55"
+rayon = "1.10"
+rfd = { version = "0.15", default-features = false }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
